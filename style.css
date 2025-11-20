@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+    background: linear-gradient(to bottom right, #000428 , #0078e1);
+}
+
+body {
+    margin: 0;
+    padding: 32px;
+    min-height: 100%;
+    background: linear-gradient(to bottom right, #000428, #005daf);
+    color: #e6eef8;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.container {
+    max-width: 980px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 20px;
+    align-items: start;
+}
+
+.card {
+    background: #0b1220;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6);
+    border: 1px solid rgba(204, 62, 62, 0.03);
+}
+
+h1 {
+    margin: 0 0 12px 0;
+    font-size: 20px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    color: #94a3b8;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    background: rgba(255, 255, 255, 0.03);
+    color: inherit;
+    outline: none;
+    font-size: 14px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: #2563eb;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    color: #94a3b8;
+    font-weight: 600;
+}
+
+.muted {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.msg {
+    padding: 8px 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.msg.error {
+    background: rgba(239, 68, 68, 0.12);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.12);
+}
+
+.msg.success {
+    background: rgba(22, 163, 74, 0.08);
+    color: #16a34a;
+    border: 1px solid rgba(22, 163, 74, 0.06);
+}
+
+.users-list {
+    max-height: 420px;
+    overflow: auto;
+    margin-top: 12px;
+}
+
+.user-item {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.02);
+    margin-bottom: 8px;
+    background:  rgba(255, 255, 255, 0.01);
+}
+
+.small {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.search-box {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.result {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.02);
+}

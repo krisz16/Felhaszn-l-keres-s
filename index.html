@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="hu">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="imgs/user.png" type="image/x-icon">
+  <!-- <script src="script.js"></script> -->
+  <title>Felhasználó keresés</title>
+
+</head>
+
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Új felhasználó hozzáadása</h1>
+      <p class="muted">Töltsd ki az alábbi mezőket, majd kattints a <strong>Hozzáad</strong> gombra.</p>
+
+      <div style="margin-top:12px">
+        <label for="username">Felhasználónév (4–16 karakter)</label>
+        <input id="username" type="text" placeholder="Név (pl. Akciós Áron)" maxlength="40">
+      </div>
+
+      <div style="margin-top:10px">
+        <label for="password">Jelszó (8–20 karakter)</label>
+        <input id="password" type="password" placeholder="Jelszó" maxlength="100">
+      </div>
+
+      <div style="margin-top:10px">
+        <label for="email">E-mail (10–20 karakter)</label>
+        <input id="email" type="email" placeholder="E-mail cím" maxlength="60">
+      </div>
+
+      <div style="margin-top:14px;display:flex;gap:10px;align-items:center">
+        <button id="addBtn" class="btn">Hozzáad</button>
+        <button id="clearBtn" class="btn secondary">Űrlap törlése</button>
+      </div>
+
+      <div id="feedback" aria-live="polite"></div>
+
+      <div class="users-list" id="usersList" style="margin-top:12px">
+      </div>
+    </div>
+
+    <div class="card">
+      <h1>Felhasználó keresés</h1>
+      <p class="muted">Írj be egy felhasználónevet és nézd meg az adatait.</p>
+
+      <div style="margin-top:10px" class="search-box">
+        <input id="searchInput" type="text" placeholder="keresett felhasználónév" />
+        <button id="searchBtn" class="btn">Keresés</button>
+      </div>
+
+      <div id="searchResult" class="result" style="display:none"></div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
